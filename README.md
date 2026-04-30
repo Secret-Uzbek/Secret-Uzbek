@@ -40,33 +40,55 @@ If you are entering this ecosystem for the first time:
 3. theory and publication repositories
 4. practice-facing branches
 
-## Main contours
+## Ecosystem layers
 
-### Theory and publication
+### 1. Theory
 
+- [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
 - [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
 - [`FMP-monograph`](https://github.com/Secret-Uzbek/FMP-monograph)
-- [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
 - [`Nullo-PLT-UCOMM-FMP-Academic-Research`](https://github.com/Secret-Uzbek/Nullo-PLT-UCOMM-FMP-Academic-Research)
 
-### Practice and infrastructure
+### 2. Publication
+
+- [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
+- [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP)
+
+### 3. Practice and infrastructure
 
 - [`AIUZ`](https://github.com/Secret-Uzbek/AIUZ)
 - [`AIUZ-Terra-codex`](https://github.com/Secret-Uzbek/AIUZ-Terra-codex)
-- [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP)
 - [`terra-translation-api`](https://github.com/Secret-Uzbek/terra-translation-api)
 - [`terra-ust-core`](https://github.com/Secret-Uzbek/terra-ust-core)
 - [`terra-ust-autobuild`](https://github.com/Secret-Uzbek/terra-ust-autobuild)
 - [`ust-mvp`](https://github.com/Secret-Uzbek/ust-mvp)
 
-### Human-facing research branches
+### 4. Governance and donor layer
+
+- [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+
+### 5. Design and philosophy branches
+
+- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
+- design, brand, and philosophy surfaces embedded across theory and AIUZ branches
+
+### 6. Human-facing research branches
 
 - [`women-made-central-asia`](https://github.com/Secret-Uzbek/women-made-central-asia)
-- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
 - [`Uzbek-mining`](https://github.com/Secret-Uzbek/Uzbek-mining)
 - [`babur-terra-codex`](https://github.com/Secret-Uzbek/babur-terra-codex)
 - [`navoiy-terra-corpus`](https://github.com/Secret-Uzbek/navoiy-terra-corpus)
 - [`ziyarat-terra-corpus`](https://github.com/Secret-Uzbek/ziyarat-terra-corpus)
+
+## Layer rule
+
+This GitHub should be read as a layered weave:
+
+- theory is not practice;
+- publication is not the same as raw theory;
+- governance should come from donor files instead of being rewritten each time;
+- design and philosophy are real layers, not decorative leftovers;
+- archive and machine traces should not dominate the first human-facing entry.
 
 ## Language rule
 
