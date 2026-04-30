@@ -5,6 +5,9 @@
 [![Central Hub](https://img.shields.io/badge/Central-FMP--CENTRAL--REPO-blue?style=for-the-badge)](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
 [![Theory](https://img.shields.io/badge/Theory-FMP%20%26%20NULLO-1f6feb?style=for-the-badge)](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
 [![Legal](https://img.shields.io/badge/Legal-terra--legal-0f6b57?style=for-the-badge)](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+[![Profile Release](https://img.shields.io/github/v/release/Secret-Uzbek/Secret-Uzbek?style=for-the-badge)](https://github.com/Secret-Uzbek/Secret-Uzbek/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/Secret-Uzbek/Secret-Uzbek?style=for-the-badge)](https://github.com/Secret-Uzbek/Secret-Uzbek/commits/main)
+[![Pages](https://img.shields.io/badge/Pages-Profile-6f42c1?style=for-the-badge)](https://secret-uzbek.github.io/Secret-Uzbek/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6394--4912-green?style=for-the-badge)](https://orcid.org/0009-0000-6394-4912)
 
 ### Fractal Metascience Paradigm · Terra Ecosystem · Human-AI Research Architecture
