@@ -1,16 +1,92 @@
-## Hi there 👋
+# Secret-Uzbek
 
-<!--
-**Secret-Uzbek/Secret-Uzbek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+[![Central Hub](https://img.shields.io/badge/Central-FMP--CENTRAL--REPO-blue?style=for-the-badge)](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
+[![Theory](https://img.shields.io/badge/Theory-FMP%20%26%20NULLO-1f6feb?style=for-the-badge)](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
+[![Legal](https://img.shields.io/badge/Legal-terra--legal-0f6b57?style=for-the-badge)](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6394--4912-green?style=for-the-badge)](https://orcid.org/0009-0000-6394-4912)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Fractal Metascience Paradigm · Terra Ecosystem · Human-AI Research Architecture
+
+</div>
+
+---
+
+## What this profile is
+
+This profile is the human-facing entry surface for a distributed GitHub
+ecosystem.
+
+It is designed to separate:
+
+- theory;
+- publication;
+- practice;
+- governance and legal donor layers;
+- human-facing research branches.
+
+It should not act like a blind archive dump.
+
+## Start here
+
+If you are entering this ecosystem for the first time:
+
+1. [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
+2. [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+3. theory and publication repositories
+4. practice-facing branches
+
+## Main contours
+
+### Theory and publication
+
+- [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
+- [`FMP-monograph`](https://github.com/Secret-Uzbek/FMP-monograph)
+- [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
+- [`Nullo-PLT-UCOMM-FMP-Academic-Research`](https://github.com/Secret-Uzbek/Nullo-PLT-UCOMM-FMP-Academic-Research)
+
+### Practice and infrastructure
+
+- [`AIUZ`](https://github.com/Secret-Uzbek/AIUZ)
+- [`AIUZ-Terra-codex`](https://github.com/Secret-Uzbek/AIUZ-Terra-codex)
+- [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP)
+- [`terra-translation-api`](https://github.com/Secret-Uzbek/terra-translation-api)
+- [`terra-ust-core`](https://github.com/Secret-Uzbek/terra-ust-core)
+- [`terra-ust-autobuild`](https://github.com/Secret-Uzbek/terra-ust-autobuild)
+- [`ust-mvp`](https://github.com/Secret-Uzbek/ust-mvp)
+
+### Human-facing research branches
+
+- [`women-made-central-asia`](https://github.com/Secret-Uzbek/women-made-central-asia)
+- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
+- [`Uzbek-mining`](https://github.com/Secret-Uzbek/Uzbek-mining)
+- [`babur-terra-codex`](https://github.com/Secret-Uzbek/babur-terra-codex)
+- [`navoiy-terra-corpus`](https://github.com/Secret-Uzbek/navoiy-terra-corpus)
+- [`ziyarat-terra-corpus`](https://github.com/Secret-Uzbek/ziyarat-terra-corpus)
+
+## Language rule
+
+The profile surface should remain English-first.
+
+Russian and other language materials may remain inside the ecosystem where they
+belong, but the public account entry should be readable in English without
+requiring local context.
+
+## Human rule
+
+This GitHub profile is for humans first and for AI second.
+
+That means:
+
+- no fake canon;
+- no broken mojibake;
+- no machine-facing map pretending to be a welcome page;
+- no random archive residue at the top surface.
+
+## Author
+
+Abdurashid Abdukarimov  
+Fractal Metascience Foundation  
+Tashkent, Uzbekistan  
+ORCID: [0009-0000-6394-4912](https://orcid.org/0009-0000-6394-4912)
