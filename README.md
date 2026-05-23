@@ -4,9 +4,8 @@
 
 [![Central Hub](https://img.shields.io/badge/Central-FMP--CENTRAL--REPO-blue?style=for-the-badge)](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
 [![Theory](https://img.shields.io/badge/Theory-FMP%20%26%20NULLO-1f6feb?style=for-the-badge)](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
+[![Publication Spine](https://img.shields.io/badge/DOI-Zenodo-0a7f5a?style=for-the-badge)](https://zenodo.org/search?q=Abdurashid%20Abdukarimov)
 [![Legal](https://img.shields.io/badge/Legal-terra--legal-0f6b57?style=for-the-badge)](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
-[![Profile Release](https://img.shields.io/github/v/release/Secret-Uzbek/Secret-Uzbek?style=for-the-badge)](https://github.com/Secret-Uzbek/Secret-Uzbek/releases)
-[![Last Commit](https://img.shields.io/github/last-commit/Secret-Uzbek/Secret-Uzbek?style=for-the-badge)](https://github.com/Secret-Uzbek/Secret-Uzbek/commits/main)
 [![Pages](https://img.shields.io/badge/Pages-Profile-6f42c1?style=for-the-badge)](https://secret-uzbek.github.io/Secret-Uzbek/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6394--4912-green?style=for-the-badge)](https://orcid.org/0009-0000-6394-4912)
 
@@ -18,43 +17,44 @@
 
 ## What this profile is
 
-This profile is the human-facing entry surface for a distributed GitHub
-ecosystem.
+This profile is the public human-facing entry surface for the wider FMP and Terra ecosystem.
 
-It is designed to separate:
+It is meant to help a first-time reader orient quickly across:
 
-- theory;
-- publication;
-- practice;
-- governance and legal donor layers;
-- human-facing research branches.
+- theory
+- publications
+- executable research infrastructure
+- governance and legal donor layers
+- applied research branches
 
-It should not act like a blind archive dump.
+It should not read like an archive dump or an internal control panel.
 
 ## Start here
 
-If you are entering this ecosystem for the first time:
+If you are entering this ecosystem for the first time, begin with these surfaces:
 
 1. [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
-2. [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
-3. theory and publication repositories
-4. practice-facing branches
+2. [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
+3. [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
+4. [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
 
-## Ecosystem layers
+## Main contours
 
-### 1. Theory
+### Theory and conceptual core
 
 - [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
 - [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
 - [`FMP-monograph`](https://github.com/Secret-Uzbek/FMP-monograph)
 - [`Nullo-PLT-UCOMM-FMP-Academic-Research`](https://github.com/Secret-Uzbek/Nullo-PLT-UCOMM-FMP-Academic-Research)
 
-### 2. Publication
+### Publication and formal research surfaces
 
 - [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
 - [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP)
+- [ORCID profile](https://orcid.org/0009-0000-6394-4912)
+- [Zenodo records](https://zenodo.org/search?q=Abdurashid%20Abdukarimov)
 
-### 3. Practice and infrastructure
+### Practice and infrastructure
 
 - [`AIUZ`](https://github.com/Secret-Uzbek/AIUZ)
 - [`AIUZ-Terra-codex`](https://github.com/Secret-Uzbek/AIUZ-Terra-codex)
@@ -63,51 +63,45 @@ If you are entering this ecosystem for the first time:
 - [`terra-ust-autobuild`](https://github.com/Secret-Uzbek/terra-ust-autobuild)
 - [`ust-mvp`](https://github.com/Secret-Uzbek/ust-mvp)
 
-### 4. Governance and donor layer
+### Governance and legal donor layer
 
 - [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
 
-### 5. Design and philosophy branches
-
-- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
-- design, brand, and philosophy surfaces embedded across theory and AIUZ branches
-
-### 6. Human-facing research branches
+### Human-facing research branches
 
 - [`women-made-central-asia`](https://github.com/Secret-Uzbek/women-made-central-asia)
 - [`Uzbek-mining`](https://github.com/Secret-Uzbek/Uzbek-mining)
 - [`babur-terra-codex`](https://github.com/Secret-Uzbek/babur-terra-codex)
 - [`navoiy-terra-corpus`](https://github.com/Secret-Uzbek/navoiy-terra-corpus)
 - [`ziyarat-terra-corpus`](https://github.com/Secret-Uzbek/ziyarat-terra-corpus)
+- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
 
-## Layer rule
+## Current public focus
 
-This GitHub should be read as a layered weave:
+At the moment, the clearest public reading path is:
 
-- theory is not practice;
-- publication is not the same as raw theory;
-- governance should come from donor files instead of being rewritten each time;
-- design and philosophy are real layers, not decorative leftovers;
-- archive and machine traces should not dominate the first human-facing entry.
+- central hub and institutional map
+- DOI-bearing publication spine
+- theory and monograph layer
+- legal and governance support layer
+- applied branches showing how continuity logic transfers into concrete domains
 
 ## Language rule
 
-The profile surface should remain English-first.
+This profile should stay English-first.
 
-Russian and other language materials may remain inside the ecosystem where they
-belong, but the public account entry should be readable in English without
-requiring local context.
+Russian, Uzbek, and other language materials remain part of the wider ecosystem, but the account entry surface should remain legible to an international reader without requiring hidden context.
 
 ## Human rule
 
-This GitHub profile is for humans first and for AI second.
+This profile is for humans first and for AI second.
 
 That means:
 
-- no fake canon;
-- no broken mojibake;
-- no machine-facing map pretending to be a welcome page;
-- no random archive residue at the top surface.
+- no mojibake
+- no fake canon
+- no machine-facing clutter pretending to be a welcome page
+- no random archive residue on the top surface
 
 ## Author
 
