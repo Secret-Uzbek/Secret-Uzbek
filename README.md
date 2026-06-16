@@ -1,111 +1,99 @@
-# Secret-Uzbek
-
 <div align="center">
 
-[![Central Hub](https://img.shields.io/badge/Central-FMP--CENTRAL--REPO-blue?style=for-the-badge)](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
-[![Theory](https://img.shields.io/badge/Theory-FMP%20%26%20NULLO-1f6feb?style=for-the-badge)](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
-[![Publication Spine](https://img.shields.io/badge/DOI-Zenodo-0a7f5a?style=for-the-badge)](https://zenodo.org/search?q=Abdurashid%20Abdukarimov)
-[![Legal](https://img.shields.io/badge/Legal-terra--legal-0f6b57?style=for-the-badge)](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
-[![Pages](https://img.shields.io/badge/Pages-Profile-6f42c1?style=for-the-badge)](https://secret-uzbek.github.io/Secret-Uzbek/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6394--4912-green?style=for-the-badge)](https://orcid.org/0009-0000-6394-4912)
+<h1>Abdurashid Abdukarimov</h1>
+<h3>Independent Researcher · Fractal Metascience Paradigm</h3>
 
-### Fractal Metascience Paradigm · Terra Ecosystem · Human-AI Research Architecture
+<p>
+  <a href="https://fractal-metascience.org/"><img src="https://img.shields.io/badge/Website-fractal--metascience.org-0a7f5a?style=for-the-badge&logo=internet-explorer&logoColor=white"/></a>
+  <a href="https://orcid.org/0009-0000-6394-4912"><img src="https://img.shields.io/badge/ORCID-0009--0000--6394--4912-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
+  <a href="https://zenodo.org/search?q=Abdukarimov%20Abdurashid&sort=mostrecent"><img src="https://img.shields.io/badge/Zenodo-88%2B%20DOI-024dad?style=for-the-badge&logo=zenodo&logoColor=white"/></a>
+  <a href="mailto:fractal.metascience@gmail.com"><img src="https://img.shields.io/badge/Email-fractal.metascience-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Tashkent%2C%20Uzbekistan-%F0%9F%87%BA%F0%9F%87%BF-1f6feb?style=flat-square"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20Science-Zenodo%20%2B%20GitHub-0a7f5a?style=flat-square"/>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Secret-Uzbek&style=flat-square&color=6f42c1" alt="profile views"/>
+</p>
 
 </div>
 
 ---
 
-## What this profile is
+## The Fractal Metascience Paradigm
 
-This profile is the public human-facing entry surface for the wider FMP and Terra ecosystem.
+FMP is a Lakatosian research programme proposing a unified epistemological framework for post-digital science. It identifies five foundational constructs:
 
-It is meant to help a first-time reader orient quickly across:
+| Construct | Full name | Role |
+|-----------|-----------|------|
+| **NULLO** | Ontological Zero-Point | Ground state of knowledge formation |
+| **PLT** | Post Lingua Trace | Semantic residue beyond explicit language |
+| **UCOM** | Universal Communication Model | Cross-domain translation protocol |
+| **EUO** | Emergent Universal Organisation | Self-organising knowledge structure |
+| **IS** | Invisible Shadow | Provenance and epistemic dark matter |
 
-- theory
-- publications
-- executable research infrastructure
-- governance and legal donor layers
-- applied research branches
+📄 **Core article (2026):** *[Fractal Metascience: A Reality-Based Epistemological Framework](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)* — under review at *Futures* (Elsevier)
 
-It should not read like an archive dump or an internal control panel.
+---
 
-## Start here
+## Key repositories
 
-If you are entering this ecosystem for the first time, begin with these surfaces:
+### Theory & Publications
+| Repository | Description |
+|------------|-------------|
+| [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO) | Central hub: theory, publications, live web surface |
+| [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm) | Core theoretical paper |
+| [`FMP-monograph`](https://github.com/Secret-Uzbek/FMP-monograph) | Full academic monograph (LaTeX) |
+| [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package) | LaTeX sources for peer-review papers |
+| [`Nullo-PLT-UCOMM-FMP-Academic-Research`](https://github.com/Secret-Uzbek/Nullo-PLT-UCOMM-FMP-Academic-Research) | NULLO, PLT, UCOM research archive |
 
-1. [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
-2. [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
-3. [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
-4. [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+### Applied Research
+| Repository | Description |
+|------------|-------------|
+| [`babur-terra-codex`](https://github.com/Secret-Uzbek/babur-terra-codex) | Fractal semantic analysis of Baburnama (9 languages) |
+| [`navoiy-terra-corpus`](https://github.com/Secret-Uzbek/navoiy-terra-corpus) | PLT analysis of Alisher Navoi's Lisonut-tayr |
+| [`ziyarat-terra-corpus`](https://github.com/Secret-Uzbek/ziyarat-terra-corpus) | Uzbek Ziyarat Tourism Discourse Lexicon (17 languages) |
+| [`women-made-central-asia`](https://github.com/Secret-Uzbek/women-made-central-asia) | Women as civilizational operators in Central Asia |
+| [`Uzbek-mining`](https://github.com/Secret-Uzbek/Uzbek-mining) | ESG and sustainable extraction research |
 
-## Main contours
+### Infrastructure
+| Repository | Description |
+|------------|-------------|
+| [`terra-translation-api`](https://github.com/Secret-Uzbek/terra-translation-api) | Semantic translation API (UCOM protocol) |
+| [`ust-mvp`](https://github.com/Secret-Uzbek/ust-mvp) | Universal Semantic Translator — live MVP |
+| [`terra-fmp-research-pipeline`](https://github.com/Secret-Uzbek/terra-fmp-research-pipeline) | Theory → code → publication pipeline |
+| [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP) | Child-centric multilingual education platform |
 
-### Theory and conceptual core
+---
 
-- [`FMP-CENTRAL-REPO`](https://github.com/Secret-Uzbek/FMP-CENTRAL-REPO)
-- [`Theory-of-fractal-metascience-paradigm`](https://github.com/Secret-Uzbek/Theory-of-fractal-metascience-paradigm)
-- [`FMP-monograph`](https://github.com/Secret-Uzbek/FMP-monograph)
-- [`Nullo-PLT-UCOMM-FMP-Academic-Research`](https://github.com/Secret-Uzbek/Nullo-PLT-UCOMM-FMP-Academic-Research)
+## GitHub Stats
 
-### Publication and formal research surfaces
+<div align="center">
 
-- [`FMP-Full-Publication-Package`](https://github.com/Secret-Uzbek/FMP-Full-Publication-Package)
-- [`AIUZ-terra-codex-FMP`](https://github.com/Secret-Uzbek/AIUZ-terra-codex-FMP)
-- [ORCID profile](https://orcid.org/0009-0000-6394-4912)
-- [Zenodo records](https://zenodo.org/search?q=Abdurashid%20Abdukarimov)
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Secret-Uzbek&show_icons=true&theme=github_dark&hide_border=true&count_private=false&include_all_commits=true"/>
+&nbsp;&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Secret-Uzbek&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
 
-### Practice and infrastructure
+</div>
 
-- [`AIUZ`](https://github.com/Secret-Uzbek/AIUZ)
-- [`AIUZ-Terra-codex`](https://github.com/Secret-Uzbek/AIUZ-Terra-codex)
-- [`terra-translation-api`](https://github.com/Secret-Uzbek/terra-translation-api)
-- [`terra-ust-core`](https://github.com/Secret-Uzbek/terra-ust-core)
-- [`terra-ust-autobuild`](https://github.com/Secret-Uzbek/terra-ust-autobuild)
-- [`ust-mvp`](https://github.com/Secret-Uzbek/ust-mvp)
+---
 
-### Governance and legal donor layer
+## Publications & DOIs
 
-- [`terra-legal`](https://github.com/AIUZ-Terra-Codex-EcoSystem/terra-legal)
+All FMP publications are archived on Zenodo under DOI. Browse the full record:
 
-### Human-facing research branches
+→ **[zenodo.org — Abdurashid Abdukarimov](https://zenodo.org/search?q=Abdukarimov%20Abdurashid&sort=mostrecent)**
 
-- [`women-made-central-asia`](https://github.com/Secret-Uzbek/women-made-central-asia)
-- [`Uzbek-mining`](https://github.com/Secret-Uzbek/Uzbek-mining)
-- [`babur-terra-codex`](https://github.com/Secret-Uzbek/babur-terra-codex)
-- [`navoiy-terra-corpus`](https://github.com/Secret-Uzbek/navoiy-terra-corpus)
-- [`ziyarat-terra-corpus`](https://github.com/Secret-Uzbek/ziyarat-terra-corpus)
-- [`fractal-silk-route-hub-invisible-shadow`](https://github.com/Secret-Uzbek/fractal-silk-route-hub-invisible-shadow)
+Selected records:
+- [Fractal Metascience: Foundations of a New Scientific Paradigm](https://doi.org/10.5281/zenodo.18155672)
+- [NULLO: Ontological Zero-Point and Holographic Emergence](https://doi.org/10.5281/zenodo.18134544)
+- [Fundamental Artifacts of FMP: EUO and PLT](https://doi.org/10.5281/zenodo.19204881)
+- [AIUZ Terra Codex — Complete Repository Archive (JSON)](https://doi.org/10.5281/zenodo.19204854)
 
-## Current public focus
+---
 
-At the moment, the clearest public reading path is:
-
-- central hub and institutional map
-- DOI-bearing publication spine
-- theory and monograph layer
-- legal and governance support layer
-- applied branches showing how continuity logic transfers into concrete domains
-
-## Language rule
-
-This profile should stay English-first.
-
-Russian, Uzbek, and other language materials remain part of the wider ecosystem, but the account entry surface should remain legible to an international reader without requiring hidden context.
-
-## Human rule
-
-This profile is for humans first and for AI second.
-
-That means:
-
-- no mojibake
-- no fake canon
-- no machine-facing clutter pretending to be a welcome page
-- no random archive residue on the top surface
-
-## Author
-
-Abdurashid Abdukarimov  
-Fractal Metascience Foundation  
-Tashkent, Uzbekistan  
-ORCID: [0009-0000-6394-4912](https://orcid.org/0009-0000-6394-4912)
+<div align="center">
+<sub>Human-first · Open Science · Tashkent, Uzbekistan</sub>
+</div>
